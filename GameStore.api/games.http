@@ -1,0 +1,29 @@
+GET http://localhost:5255/games
+
+###
+GET  http://localhost:5255/games/6
+
+###
+POST http://localhost:5255/games
+Content-Type: application/json
+
+{
+    "name": "Cyberpunk 2077",
+    "genre": "Action role-playing",
+    "price": 59.99,
+    "releaseDate": "2020-12-10"
+}
+
+###
+PUT http://localhost:5255/games/6
+Content-Type: application/json
+
+{
+    "name": "Cyberpunk 2077 - Updated",
+    "genre": "Action role-playing",
+    "price":  9.99,
+    "releaseDate": "2020-12-10"
+}
+
+###
+DELETE http://localhost:5255/games/6
